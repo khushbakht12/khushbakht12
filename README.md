@@ -42,6 +42,9 @@
 - **Bachelor of Science in Computer Science (BSCS)**
   - **The University of Lahore**
   - _Currently in 5th Semester_
+- **Air Base Inter College, Mushaf, Sargodha**
+  -**Intermediate (Pre-Engineering)**  
+  - _July 2022 – June 2024_
 
 ## Bio
 
