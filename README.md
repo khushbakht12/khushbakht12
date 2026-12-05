@@ -70,6 +70,7 @@ _I am a Computer Science student passionate about Artificial Intelligence, Machi
   > Enhanced the previous project by implementing Data Structures and Algorithms, primarily using Queue and Linked List concepts.
 
 - **Movie Recommendation System (Machine Learning)**
+- > _5th Semester_
   > _Academic / Learning Project_
   >
   > Developed a content-based movie recommendation system using Python, data processing, and similarity techniques.
@@ -100,13 +101,12 @@ _I am a Computer Science student passionate about Artificial Intelligence, Machi
 
 ## 🌱 Currently Learning
 
-- **Python** – Strengthening programming fundamentals and practical implementation.
-- **Artificial Intelligence & Machine Learning** – Exploring fundamental concepts and applications.
-- **Large Language Models (LLMs)** – Understanding how modern language models work.
-- **Retrieval-Augmented Generation (RAG)** – Learning retrieval-based AI architectures.
-- **Embeddings & Vector Databases** – Exploring numerical representations and semantic search.
-- **AI Agents & LangGraph** – Exploring agentic AI and AI application development.
-- **NoSQL Databases** – Expanding database knowledge.
+- **Python** 
+- **Artificial Intelligence & Machine Learning** 
+- **LLMs** 
+- **RAG** 
+- **Embeddings & Vector Databases**
+- **NoSQL Databases**
 
 <img src="https://github.com/darsaveli/Mariam/blob/main/1479814528_webarebears.gif" width="390px" align="center">
 
@@ -145,8 +145,6 @@ class Developer:
             "RAG",
             "Embeddings",
             "Vector Databases",
-            "AI Agents",
-            "LangGraph",
             "NoSQL"
         ]
 
