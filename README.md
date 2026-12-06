@@ -105,10 +105,8 @@ _I am a Computer Science student passionate about Artificial Intelligence, Machi
 ## 🌱 Currently Learning
 
 - **Python** 
-- **Artificial Intelligence & Machine Learning** 
 - **LLMs** 
 - **RAG** 
-- **Embeddings & Vector Databases**
 - **NoSQL Databases**
 
 <img src="https://github.com/darsaveli/Mariam/blob/main/1479814528_webarebears.gif" width="390px" align="center">
